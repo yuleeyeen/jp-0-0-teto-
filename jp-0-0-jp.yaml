@@ -1,0 +1,236 @@
+%YAML 1.2
+---
+symbols: []
+entries:
+  - grapheme: a
+    phonemes: [a]
+  - grapheme: i
+    phonemes: [i]
+  - grapheme: u
+    phonemes: [u]
+  - grapheme: e
+    phonemes: [e]
+  - grapheme: o
+    phonemes: [o]
+  - grapheme: n
+    phonemes: [n]
+  - grapheme: r
+    phonemes: [r]
+  - grapheme: ka
+    phonemes: [k, a]
+  - grapheme: ki
+    phonemes: [k, i]
+  - grapheme: kya
+    phonemes: [k, y, a]
+  - grapheme: kyu
+    phonemes: [k, y, u]
+  - grapheme: kye
+    phonemes: [k, y, e]
+  - grapheme: ku
+    phonemes: [k, u]
+  - grapheme: ke
+    phonemes: [k, e]
+  - grapheme: ko
+    phonemes: [k, o]
+  - grapheme: ga
+    phonemes: [g, a]
+  - grapheme: gi
+    phonemes: [g, i]
+  - grapheme: gya
+    phonemes: [g, y, a]
+  - grapheme: gyu
+    phonemes: [g, y, u]
+  - grapheme: gye
+    phonemes: [g, y, e]
+  - grapheme: gyo
+    phonemes: [g, y, o]
+  - grapheme: gu
+    phonemes: [g, u]
+  - grapheme: ge
+    phonemes: [g, e]
+  - grapheme: go
+    phonemes: [g, o]
+  - grapheme: sa
+    phonemes: [s, a]
+  - grapheme: si
+    phonemes: [s, i]
+  - grapheme: shi
+    phonemes: [sh, i]
+  - grapheme: sha
+    phonemes: [sh, y, a]
+  - grapheme: shu
+    phonemes: [sh, y, u]
+  - grapheme: she
+    phonemes: [sh, y, e]
+  - grapheme: sho
+    phonemes: [sh, y, o]
+  - grapheme: su
+    phonemes: [s, u]
+  - grapheme: so
+    phonemes: [s, o]
+  - grapheme: za
+    phonemes: [z, a]
+  - grapheme: zi
+    phonemes: [z, i]
+  - grapheme: ji
+    phonemes: [j, i]
+  - grapheme: ja
+    phonemes: [j, y, a]
+  - grapheme: ju
+    phonemes: [j, y, u]
+  - grapheme: je
+    phonemes: [j, y, e]
+  - grapheme: jo
+    phonemes: [j, y, o]
+  - grapheme: zu
+    phonemes: [z, u]
+  - grapheme: ze
+    phonemes: [z, e]
+  - grapheme: zo
+    phonemes: [z, o]
+  - grapheme: ta
+    phonemes: [t, a]
+  - grapheme: ti
+    phonemes: [t, i]
+  - grapheme: chi
+    phonemes: [ch, i]
+  - grapheme: cha
+    phonemes: [ch, y, a]
+  - grapheme: chu
+    phonemes: [ch, y, u]
+  - grapheme: che
+    phonemes: [ch, y, e]
+  - grapheme: cho
+    phonemes: [ch, y, o]
+  - grapheme: tu
+    phonemes: [t, u]
+  - grapheme: tsu
+    phonemes: [ts, u]
+  - grapheme: tsa
+    phonemes: [ts, a]
+  - grapheme: tsi
+    phonemes: [ts, i]
+  - grapheme: tse
+    phonemes: [ts, e]
+  - grapheme: tso
+    phonemes: [ts, o]
+  - grapheme: te
+    phonemes: [t, e]
+  - grapheme: to
+    phonemes: [t, o]
+  - grapheme: da
+    phonemes: [d, a]
+  - grapheme: di
+    phonemes: [d, i]
+  - grapheme: dji
+    phonemes: [dj, i]
+  - grapheme: dja
+    phonemes: [dj, a]
+  - grapheme: dju
+    phonemes: [dj, u]
+  - grapheme: dje
+    phonemes: [dj, e]
+  - grapheme: djo
+    phonemes: [dj, o]
+  - grapheme: du
+    phonemes: [d, u]
+  - grapheme: dzu
+    phonemes: [dz, u]
+  - grapheme: dza
+    phonemes: [dz, a]
+  - grapheme: dzi
+    phonemes: [dz, i]
+  - grapheme: dze
+    phonemes: [dz, e]
+  - grapheme: dzo
+    phonemes: [dz, o]
+  - grapheme: de
+    phonemes: [d, e]
+  - grapheme: do
+    phonemes: [d, o]
+  - grapheme: na
+    phonemes: [n', a]
+  - grapheme: ni
+    phonemes: [n', i]
+  - grapheme: nu
+    phonemes: [n', u]
+  - grapheme: ne
+    phonemes: [n', e]
+  - grapheme: no
+    phonemes: [n', o]
+  - grapheme: ha
+    phonemes: [h, a]
+  - grapheme: hi
+    phonemes: [h, i]
+  - grapheme: hu
+    phonemes: [h, u]
+  - grapheme: fu
+    phonemes: [f, u]
+  - grapheme: fa
+    phonemes: [f, a]
+  - grapheme: fi
+    phonemes: [f, i]
+  - grapheme: fe
+    phonemes: [f, e]
+  - grapheme: fo
+    phonemes: [f, o]
+  - grapheme: he
+    phonemes: [h, e]
+  - grapheme: ho
+    phonemes: [h, o]
+  - grapheme: ba
+    phonemes: [b, a]
+  - grapheme: bi
+    phonemes: [b, i]
+  - grapheme: bu
+    phonemes: [b, u]
+  - grapheme: be
+    phonemes: [b, e]
+  - grapheme: bo
+    phonemes: [b, o]
+  - grapheme: pa
+    phonemes: [p, a]
+  - grapheme: pi
+    phonemes: [p, i]
+  - grapheme: pu
+    phonemes: [p, u]
+  - grapheme: pe
+    phonemes: [p, e]
+  - grapheme: po
+    phonemes: [p, o]
+  - grapheme: ma
+    phonemes: [m', a]
+  - grapheme: mi
+    phonemes: [m', i]
+  - grapheme: mu
+    phonemes: [m', u]
+  - grapheme: me
+    phonemes: [m', e]
+  - grapheme: mo
+    phonemes: [m', o]
+  - grapheme: ya
+    phonemes: [y, a]
+  - grapheme: yu
+    phonemes: [y, u]
+  - grapheme: ye
+    phonemes: [y, e]
+  - grapheme: yo
+    phonemes: [y, o]
+  - grapheme: ra
+    phonemes: [r', a]
+  - grapheme: ri
+    phonemes: [r', i]
+  - grapheme: ru
+    phonemes: [r', u]
+  - grapheme: re
+    phonemes: [r', e]
+  - grapheme: ro
+    phonemes: [r', o]
+  - grapheme: wa
+    phonemes: [w, a]
+  - grapheme: wi
+    phonemes: [w, i]
+  - grapheme: we
+    phonemes: [w, e]
+  - grapheme: wo
+    phonemes: [w, o]
